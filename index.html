@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top Front-end BOOKS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100">
+  <header class="bg-white shadow-md mb-8">
+    <div class="container mx-auto px-4 py-6">
+      <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
+        <h1 class="text-3xl font-bold text-blue-600">Top Front-end Books</h1>
+        <nav class="flex gap-6">
+          <a href="#about" class="text-gray-700 hover:text-blue-600 font-medium">Sobre</a>
+          <a href="#books" class="text-gray-700 hover:text-blue-600 font-medium">Livros</a>
+          <a href="#contact" class="text-gray-700 hover:text-blue-600 font-medium">Contato</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+
+  <section id="about" class="container mx-auto px-4 mb-12">
+    <div class="bg-white rounded-lg shadow-lg p-8 text-center max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold mb-4 text-gray-800">About This Collection</h2>
+      <p class="text-gray-600 text-lg mb-6">
+        Here are some of the best books to learn front-end development, covering HTML, CSS, JavaScript, and more.
+      </p>
+      <div class="flex justify-center">
+        <div class="bg-blue-100 rounded-lg p-6 w-32 h-32 flex items-center justify-center">
+          <span class="text-4xl">📚</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="books" class="container mx-auto px-4 mb-12">
+    <h2 class="text-3xl font-bold text-center mb-8 text-gray-800">Featured Books</h2>
+    <div id="book-list" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+  </section>
+
+
+  <section id="contact" class="container mx-auto px-4 mb-12">
+    <div class="bg-white rounded-lg shadow-lg p-8 text-center max-w-3xl mx-auto">
+      <h2 class="text-3xl font-bold mb-4 text-gray-800">Contact</h2>
+      <p class="text-gray-600 text-lg">
+        For suggestions or book recommendations, reach out at 
+        <a href="mailto:frontbooks@example.com" class="text-blue-600 hover:underline font-medium">
+          frontbooks@example.com
+        </a>.
+      </p>
+      <p class="text-gray-600 mt-4">
+        For more book descriptions, visit 
+        <a href="https://www.casadocodigo.com.br/collections/livros-de-front-end" target="_blank" class="text-blue-600 hover:underline font-medium">
+          Casa do Código
+        </a>.
+      </p>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
